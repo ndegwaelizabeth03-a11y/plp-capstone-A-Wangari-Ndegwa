@@ -1,0 +1,5 @@
+segment,customers,net_revenue,median_recency_days,median_orders,revenue_share_pct
+Champions,1188,11571347.92,16.0,12.0,70.7
+Loyal,1133,2588221.44,43.0,5.0,15.8
+Needs attention,1760,1689249.62,143.0,3.0,10.3
+At risk,1757,512751.15,421.0,1.0,3.1

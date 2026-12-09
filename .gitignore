@@ -1,0 +1,9 @@
+outputs/retail.db
+outputs/rfm_customers.csv
+data/*.xlsx
+__pycache__/
+data/*.csv
+data/*.db
+data/.salt
+.ipynb_checkpoints/
+.venv/
