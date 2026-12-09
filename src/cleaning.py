@@ -60,3 +60,19 @@ def clean_retail(raw):
               "Non-positive quantity without a cancellation is a stock adjustment")
     df["revenue"] = df["quantity"] * df["price"]
     return df.reset_index(drop=True), pd.DataFrame(log)
+
+
+def to_sqlite(df, path="../data/retail.db"):
+    """Load the clean data as three tables: sales, products, customers."""
+    import sqlite3
+    mode = lambda s: s.mode().iat[0] if s.notna().any() else None
+    tables = {
+        "sales": df[["invoice", "stockcode", "customer_id", "country", "invoicedate",
+                     "quantity", "price", "revenue", "is_cancelled"]],
+        "products": df.groupby("stockcode").description.agg(mode).reset_index(),
+        "customers": df.dropna(subset=["customer_id"]).groupby("customer_id").country.agg(mode).reset_index(),
+    }
+    with sqlite3.connect(path) as con:
+        for name, table in tables.items():
+            table.to_sql(name, con, index=False, if_exists="replace")
+            print(name, len(table))

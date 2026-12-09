@@ -31,7 +31,7 @@ Python, NumPy, pandas, SciPy, Matplotlib, SQLite, Jupyter, Looker Studio, Excel.
 
 ## Repository structure
     data/        raw data, source notes, ethics statement
-    src/         cleaning function
+    src/         cleaning function and analysis helpers
     notebooks/   01 cleaning, 02 EDA, 03 analysis
     sql/         commented queries
     reports/     summary, visuals, slides, Excel table
