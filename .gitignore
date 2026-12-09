@@ -8,3 +8,4 @@ data/.salt
 .ipynb_checkpoints/
 .venv/
 ~$*
+reports/dashboard_data.csv
