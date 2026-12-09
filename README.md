@@ -47,7 +47,7 @@ The data is in `data/`. From the repository root:
 ## Dashboard
 ![Dashboard](reports/dashboard.png)
 
-Live dashboard: https://datastudio.google.com/reporting/fc751643-3991-4912-8e57-3652034469e0/page/qIEFG
+Live dashboard: https://datastudio.google.com/reporting/b71dfaa8-ef7a-4ba9-a328-44b27ff9d4d6
 
 
 ## Author
